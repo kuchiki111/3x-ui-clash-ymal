@@ -1842,6 +1842,7 @@ rules:
 - DOMAIN-SUFFIX,agro.hk,PROXY
 - DOMAIN-SUFFIX,ai.dev,PROXY
 - DOMAIN-SUFFIX,ai.studio,PROXY
+- DOMAIN-SUFFIX,aicu.cc,PROXY
 - DOMAIN-SUFFIX,aidc.com.tw,PROXY
 - DOMAIN-SUFFIX,aihub.top,PROXY
 - DOMAIN-SUFFIX,aiosearch.com,PROXY
@@ -2609,6 +2610,7 @@ rules:
 - DOMAIN-SUFFIX,daliulian.org,PROXY
 - DOMAIN-SUFFIX,danbooru.donmai.us,PROXY
 - DOMAIN-SUFFIX,danke4china.net,PROXY
+- DOMAIN-SUFFIX,danmakus.com,PROXY
 - DOMAIN-SUFFIX,darmau.co,PROXY
 - DOMAIN-SUFFIX,darpa.mil,PROXY
 - DOMAIN-SUFFIX,darrenliuwei.com,PROXY
@@ -5077,6 +5079,7 @@ rules:
 - DOMAIN-SUFFIX,southnews.com.tw,PROXY
 - DOMAIN-SUFFIX,southpark.cc.com,PROXY
 - DOMAIN-SUFFIX,sowers.org.hk,PROXY
+- DOMAIN-SUFFIX,spacedesk.net,PROXY
 - DOMAIN-SUFFIX,spaceforce.mil,PROXY
 - DOMAIN-SUFFIX,spaces.hightail.com,PROXY
 - DOMAIN-SUFFIX,spacex.com,PROXY
