@@ -5811,6 +5811,7 @@ rules:
 - DOMAIN-SUFFIX,weijingsheng.org,PROXY
 - DOMAIN-SUFFIX,weiming.info,PROXY
 - DOMAIN-SUFFIX,weisuo.ws,PROXY
+- DOMAIN-SUFFIX,welib.gl,PROXY
 - DOMAIN-SUFFIX,welt.de,PROXY
 - DOMAIN-SUFFIX,wemigrate.org,PROXY
 - DOMAIN-SUFFIX,wengewang.org,PROXY
